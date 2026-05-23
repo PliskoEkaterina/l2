@@ -1,0 +1,228 @@
+{
+	"protections": [
+		{
+			"main": {
+				"name": "ДЗТ АТ1",
+				"current_ustavka": 500,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "МТЗ АТ1",
+				"current_ustavka": 800,
+				"time_ustavka": 1200,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ДЗТ АТ2",
+				"current_ustavka": 500,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "МТЗ АТ2",
+				"current_ustavka": 800,
+				"time_ustavka": 1200,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ДЗШ 220кВ с1",
+				"current_ustavka": 400,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "ТО 220кВ с1",
+				"current_ustavka": 500,
+				"time_ustavka": 300,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ДЗШ 220кВ с2",
+				"current_ustavka": 400,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "ТО 220кВ с2",
+				"current_ustavka": 500,
+				"time_ustavka": 300,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ДЗШ 110кВ с1",
+				"current_ustavka": 600,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "ТО 110кВ с1",
+				"current_ustavka": 700,
+				"time_ustavka": 400,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ДЗШ 110кВ с2",
+				"current_ustavka": 600,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "ТО 110кВ с2",
+				"current_ustavka": 700,
+				"time_ustavka": 400,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ДЗШ 10кВ с1",
+				"current_ustavka": 2000,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "ТО 10кВ с1",
+				"current_ustavka": 4000,
+				"time_ustavka": 450,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ДЗШ 10кВ с2",
+				"current_ustavka": 2000,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "ТО 10кВ с2",
+				"current_ustavka": 4000,
+				"time_ustavka": 450,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ТНЗНП Л220-1",
+				"current_ustavka": 500,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "МТЗ Л220-1",
+				"current_ustavka": 600,
+				"time_ustavka": 950,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ТНЗНП Л220-2",
+				"current_ustavka": 500,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "МТЗ Л220-2",
+				"current_ustavka": 600,
+				"time_ustavka": 950,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ТНЗНП Л110-1",
+				"current_ustavka": 700,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "МТЗ Л110-1",
+				"current_ustavka": 800,
+				"time_ustavka": 600,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ТНЗНП Л110-2",
+				"current_ustavka": 700,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "МТЗ Л110-2",
+				"current_ustavka": 800,
+				"time_ustavka": 600,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ТНЗНП Л110-3",
+				"current_ustavka": 700,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "МТЗ Л110-3",
+				"current_ustavka": 800,
+				"time_ustavka": 600,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ТНЗНП Л10-1",
+				"current_ustavka": 300,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "МТЗ Л10-1",
+				"current_ustavka": 500,
+				"time_ustavka": 800,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ТНЗНП Л10-2",
+				"current_ustavka": 300,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "МТЗ Л10-2",
+				"current_ustavka": 500,
+				"time_ustavka": 800,
+				"fail_percent": 10
+			}
+		},
+		{
+			"main": {
+				"name": "ТНЗНП Л10-3",
+				"current_ustavka": 300,
+				"time_ustavka": 0,
+				"fail_percent": 5
+			},
+			"reserve": {
+				"name": "МТЗ Л10-3",
+				"current_ustavka": 500,
+				"time_ustavka": 800,
+				"fail_percent": 10
+			}
+		}
+	]
+}
